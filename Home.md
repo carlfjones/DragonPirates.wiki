@@ -156,24 +156,24 @@ Plan for today/tomorrow:
 * Danny and Chris to look at testing using Xunit
 * Look at using an array to store highscores
 
-#Misc:
+# Misc:
 * Dinner from 6pm
 * Have costumes for demo day?
 
 ## Stand Up Friday 8th August 10:30am
 
-#Mood check in:  
+# Mood check in:  
 * charzard
 * green x2
 * amber
 * green/amber
 
-#Updates
+# Updates
 * Game has been deployed to phone - possible to put on Google Play store
 * Tests - still issues
 * Homepage - have Play and Options buttons plus flag image. 
 
-#To Do
+# To Do
 * Options page to change colour of dragon
 * Tests - Danny, Chris and Carl to look at this
 * Update readme with instructions to download app - Remy
@@ -182,18 +182,18 @@ Plan for today/tomorrow:
 * Leaderboard
 * Homepage/options page - Remy/Jake
 
-##Retro 5pm Friday 9 August
+## Retro 5pm Friday 9 August
 
 Lead by Carl
 
 Mood check in: 3Happy, Medium, Medium/Happy,  
 
-#Tasks completed:
+# Tasks completed:
 * Countdown screen - Jake/Remy 
 * Testing - some progress..
 * Game features - have some archers that fire arrows at the dragon.
 
-#Weekend To dos:
+# Weekend To dos:
 
 * Improvement to archers and pirates - Carl
 * Testing - Danny and Remy
@@ -206,26 +206,26 @@ Project To dos:
 * Soundtrack/sound effects
 * Put on Play Store
 
-##Stand up Monday 12 August AM
+## Stand up Monday 12 August AM
 
 (Minus Jake)
 
-#Mood check in:
+# Mood check in:
 * Used Richter Scale
 * everyone minor score
 
-#Weekend updates:
+# Weekend updates:
 * Redesign of game with ghosts and ship and islands
 * Ship floats 
 * Cannot get this to work on ghosts :(
 
-#Other thoughts:
+# Other thoughts:
 * Leaderboard - use key value pairs 
 * Look into how to store game 
 * End game screen 
 * Testing - Remy proposed that we do via spreadsheet on each script 
 
-#Sprint plan 
+# Sprint plan 
 * Testing
 * Moving ghosts
 * Delay cannonball fire
@@ -238,9 +238,9 @@ Project To dos:
 Other thoughts:
 * Pirate hats for Friday
 
-#Retro Mon 12 August PM
+# Retro Mon 12 August PM
 
-#Mood check in: 
+# Mood check in: 
 * one sad
 * one happy
 * 2 medium/happy
@@ -249,7 +249,7 @@ Other thoughts:
 Updates:
 * Received review from Sophie
 
-#Lessons learned:
+# Lessons learned:
 
 * C# hashes are hard..
 * Persistence is good
@@ -258,9 +258,9 @@ Updates:
 
 Team golf on weds 
 
-##Stand Up Tues 13 August AM
+## Stand Up Tues 13 August AM
 
-#Mood check in: 
+# Mood check in: 
 
 * Shiny day - Remy
 * Sunny Jim - Carl
@@ -269,11 +269,11 @@ Team golf on weds
 * Windy - Danny
 
 
-#Completed:
+# Completed:
 * Delay cannonball fire
 * Particle effects 
 
-#To do:
+# To do:
 * Moving ghosts
 * Tidal wave
 * Storms
